@@ -1,0 +1,9 @@
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 1: import: command not found
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 2: import: command not found
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 3: import: command not found
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 4: import: command not found
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 5: import: command not found
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 6: from: command not found
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 7: from: command not found
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 9: syntax error near unexpected token `('
+/Users/bkmobil/Projects/extensions/l1-cache-extension-chrome/bridge/bridge.py: line 9: `DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "activity_logs.sqlite")'

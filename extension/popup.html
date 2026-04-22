@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L1 Cache</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="header-left">
+                <span class="logo">L1 Cache</span>
+                <span id="bridge-status" class="dot dot--checking" title="Bridge status"></span>
+            </div>
+            <div class="header-right">
+                <input type="date" id="date-picker" />
+            </div>
+        </header>
+
+        <div id="log-list"></div>
+
+        <div id="input-area">
+            <div class="hour-row">
+                <label for="hour-select">Hour</label>
+                <select id="hour-select"></select>
+            </div>
+            <div class="compose-row">
+                <textarea
+                    id="activity-input"
+                    placeholder="What did you get done this hour?"
+                    rows="3"
+                ></textarea>
+                <div class="compose-actions">
+                    <button id="cancel-btn" title="Cancel edit (Escape)" style="display:none;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                    <button id="send-btn" title="Save (Enter)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <span id="entry-count">0 entries</span>
+            <button id="copy-btn" title="Copy today's log">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                Copy day
+            </button>
+        </footer>
+
+        <div id="toast"></div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
